@@ -1,6 +1,6 @@
 # 项目 AI 助手指南
 
-> 本文件由 [ai-dev-scaffold](https://github.com/YOUR_ORG/ai-dev-scaffold) 生成。
+> 本文件由 [ai-dev-scaffold](https://github.com/superman-killig/ai-dev-scaffold) 生成。
 > 首次使用请填写 `TODO` 占位内容,然后删除本行提示。
 
 本项目采用 **OpenSpec + 自定义 Skills** 混合方式,实现规范驱动的开发流程。
@@ -172,7 +172,7 @@ git add . && git commit
 - [OpenSpec 官方文档](https://github.com/Fission-AI/OpenSpec)
 - [OpenSpec 配置](./openspec/config.yaml)
 - [Skills 索引](./.kiro/skills/index.md)
-- [脚手架仓库](https://github.com/YOUR_ORG/ai-dev-scaffold)
+- [脚手架仓库](https://github.com/superman-killig/ai-dev-scaffold)
 
 ---
 

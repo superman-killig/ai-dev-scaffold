@@ -3,7 +3,7 @@
 # 将 OpenSpec + 自定义 Skills 脚手架安装到当前项目
 #
 # Usage:
-#   curl -sSL https://raw.githubusercontent.com/YOUR_ORG/ai-dev-scaffold/main/init.sh | bash
+#   curl -sSL https://raw.githubusercontent.com/superman-killig/ai-dev-scaffold/main/init.sh | bash
 #   bash ~/ai-dev-scaffold/init.sh                            # 本地方式
 #   bash init.sh --force                                      # 覆盖已有文件
 #   bash init.sh --from-local ~/ai-dev-scaffold               # 显式指定本地脚手架路径
@@ -12,8 +12,8 @@
 set -euo pipefail
 
 # ==================== 配置 ====================
-SCAFFOLD_REPO="${SCAFFOLD_REPO:-https://github.com/YOUR_ORG/ai-dev-scaffold}"
-SCAFFOLD_RAW="${SCAFFOLD_RAW:-https://raw.githubusercontent.com/YOUR_ORG/ai-dev-scaffold/main}"
+SCAFFOLD_REPO="${SCAFFOLD_REPO:-https://github.com/superman-killig/ai-dev-scaffold}"
+SCAFFOLD_RAW="${SCAFFOLD_RAW:-https://raw.githubusercontent.com/superman-killig/ai-dev-scaffold/main}"
 
 FORCE=false
 FROM_LOCAL=""

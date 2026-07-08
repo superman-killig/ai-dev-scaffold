@@ -16,7 +16,7 @@
 cd my-new-project/
 
 # 方式 1: 远程一行命令(推荐)
-curl -sSL https://raw.githubusercontent.com/YOUR_ORG/ai-dev-scaffold/main/init.sh | bash
+curl -sSL https://raw.githubusercontent.com/superman-killig/ai-dev-scaffold/main/init.sh | bash
 
 # 方式 2: 本地脚手架
 bash ~/ai-dev-scaffold/init.sh
